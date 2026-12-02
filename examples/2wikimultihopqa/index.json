@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_01.json",
+    "question_id": "83bf3b5a0bd911eba7f7acde48001122",
+    "question": "When did Lothair Ii's mother die?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_02.json",
+    "question_id": "462bb642099211ebbdb0ac1f6bf848b6",
+    "question": "Are Marufabad and Nasamkhrali both located in the same country?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_03.json",
+    "question_id": "7f7046d308f711ebbdaaac1f6bf848b6",
+    "question": "Who was born first out of Aivar Kuusmaa and Andy Summers?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_04.json",
+    "question_id": "9fe6a6760baf11ebab90acde48001122",
+    "question": "Who is Raghnall Mac Ruaidhrí's paternal grandfather?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_05.json",
+    "question_id": "551e024408a611ebbd7fac1f6bf848b6",
+    "question": "Do both films Interview With A Hitman and The Last Coupon have the directors from the same country?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_01.json",
+    "question_id": "5ab69f9a554299710c8d1ef8",
+    "question": "The fictional private detective that appears in \"The Adventure of the Seven Clocks\" what written by whom?"
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_02.json",
+    "question_id": "5abc030e554299642a094bdc",
+    "question": "The Distribution of Industry act was passed by a man who was prime minister when? "
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_03.json",
+    "question_id": "5ae6c2285542995703ce8b9a",
+    "question": "Sparking the Marian civil war, who helped the recently abdicated queen to escape her imprisonment?"
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_04.json",
+    "question_id": "5ab57fc4554299488d4d99c0",
+    "question": "In which county is the town in which Raymond Robertsen was born ?"
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_05.json",
+    "question_id": "5ade9c9c5542997c77adee8c",
+    "question": "What screenplay was worked on by both Edward Carfagno and Miklos Rozsa?"
+  }
+]

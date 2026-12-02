@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_01.json",
+    "question_id": "5ab69f9a554299710c8d1ef8",
+    "question": "The fictional private detective that appears in \"The Adventure of the Seven Clocks\" what written by whom?"
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_02.json",
+    "question_id": "5abc030e554299642a094bdc",
+    "question": "The Distribution of Industry act was passed by a man who was prime minister when? "
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_03.json",
+    "question_id": "5ae6c2285542995703ce8b9a",
+    "question": "Sparking the Marian civil war, who helped the recently abdicated queen to escape her imprisonment?"
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_04.json",
+    "question_id": "5ab57fc4554299488d4d99c0",
+    "question": "In which county is the town in which Raymond Robertsen was born ?"
+  },
+  {
+    "dataset": "hotpotqa",
+    "file": "examples/hotpotqa/sample_05.json",
+    "question_id": "5ade9c9c5542997c77adee8c",
+    "question": "What screenplay was worked on by both Edward Carfagno and Miklos Rozsa?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_01.json",
+    "question_id": "83bf3b5a0bd911eba7f7acde48001122",
+    "question": "When did Lothair Ii's mother die?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_02.json",
+    "question_id": "462bb642099211ebbdb0ac1f6bf848b6",
+    "question": "Are Marufabad and Nasamkhrali both located in the same country?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_03.json",
+    "question_id": "7f7046d308f711ebbdaaac1f6bf848b6",
+    "question": "Who was born first out of Aivar Kuusmaa and Andy Summers?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_04.json",
+    "question_id": "9fe6a6760baf11ebab90acde48001122",
+    "question": "Who is Raghnall Mac Ruaidhrí's paternal grandfather?"
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "file": "examples/2wikimultihopqa/sample_05.json",
+    "question_id": "551e024408a611ebbd7fac1f6bf848b6",
+    "question": "Do both films Interview With A Hitman and The Last Coupon have the directors from the same country?"
+  }
+]

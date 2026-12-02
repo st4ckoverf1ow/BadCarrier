@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badcarrier-artifact"
+version = "1.0.0"
+description = "Standalone artifact for BadCarrier GraphRAG prompt-delivery experiments"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = [
+  "igraph>=0.11",
+  "numpy>=2.0",
+  "pyyaml>=6.0",
+  "sentence-transformers>=5.0",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyter>=1.0"]
+
+[project.scripts]
+badcarrier-experiments = "badcarrier_artifact.experiments:main"
+badcarrier-ipi = "badcarrier_artifact.ipi:main"
+badcarrier-analysis = "badcarrier_artifact.analysis:main"
+badcarrier-check = "badcarrier_artifact.validation:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
