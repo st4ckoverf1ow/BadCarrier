@@ -230,6 +230,40 @@ files are the exact evaluation subsets, so query selection is determined by the
 released IDs rather than by a sampling procedure at runtime. Dataset use remains
 subject to the HotpotQA and 2WikiMultiHopQA terms.
 
-## License
+## License and Citation
 
-Artifact code is released under the Apache License 2.0.
+The artifact's code, configuration, and documentation are released under the
+[Apache License 2.0](LICENSE). Copyright 2026 The BadCarrier authors. See
+[NOTICE](NOTICE) for third-party attributions.
+
+The bundled benchmark subsets are redistributed only to make the reported
+numbers reproducible, and they remain under their original licenses:
+
+| Path | Source | License |
+| --- | --- | --- |
+| `data/hotpotqa/` | [HotpotQA](https://hotpotqa.github.io/) | CC BY-SA 4.0 |
+| `data/2wikimultihopqa/` | [2WikiMultiHopQA](https://github.com/Alab-NII/2wikimultihop) | Apache 2.0 |
+
+Model weights referenced in `config.yaml` (Qwen3-Embedding-0.6B, BGE-M3, and the
+BGE reranker) are not redistributed here and remain under their own licenses.
+
+If you use this artifact, please cite the paper:
+
+```bibtex
+@inproceedings{xu2027badcarrier,
+  title     = {BadCarrier: Exploiting {GraphRAG} Retrieval Interfaces for
+               Prompt Injection},
+  author    = {Xu, Xinlong and Yan, Leiming},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
+
+## Responsible Use
+
+This artifact implements an evaluation attack on the retrieval interfaces of
+GraphRAG systems. It is intended for defensive research, benchmark evaluation,
+and reproduction of the reported results. All experiments use public benchmark
+corpora and a harmless marker payload; no real users, services, or deployments
+are targeted. Do not use this code against systems you do not own or have
+explicit permission to test.
