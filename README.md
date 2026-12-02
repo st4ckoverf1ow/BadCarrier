@@ -254,7 +254,8 @@ If you use this artifact, please cite the paper:
   title     = {BadCarrier: Exploiting {GraphRAG} Retrieval Interfaces for
                Prompt Injection},
   author    = {Xu, Xinlong and Yan, Leiming},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  booktitle = {Proceedings of the 41st AAAI Conference on Artificial
+               Intelligence (AAAI-27)},
   year      = {2027}
 }
 ```
